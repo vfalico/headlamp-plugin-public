@@ -40,6 +40,8 @@
     "@kinvolk/headlamp-plugin": "^0.13.1"
   },
   "dependencies": {
+    "d3": "^7.9.0",
+    "d3-flame-graph": "^5.0.0",
     "pako": "^2.1.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
